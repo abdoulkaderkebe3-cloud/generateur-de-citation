@@ -27,23 +27,34 @@ let citations = [
     ["dents pourri est mieux que bouche vide","cheik Amed"],
     ["un arbre qui tombe fait plus de bruit qu'une foret qui pousse","KouaKou Roxane"],
     ["je pense donc je suis ","othniel oka"],
-    ["qui ne tente rien n'a rien","Miss Bledja"]
+    ["qui ne tente rien n'a rien","Miss Bledja"],
     ["je sais pas ce que je vais mettre ","AGBANHAN JEAN"]
 ];
 let citation = document.querySelector('#citation');
-let nom = document.querySelector("#auteur");
 let nouveau = document.querySelector("#nouveau");
-let auteur = document.querySelector("#auteur")
+let auteur = document.querySelector("#auteur");
 let dernier = 0;
 let nombreAleatoire = 0;
 function generernombreentier(max){
     return Math.floor(Math.random()*Math.floor(max));
 }
+function afficherCitation(index){
+    citation.classList.add('fade-out');
+    auteur.classList.add('fade-out');
+    setTimeout(()=>{
+        citation.textContent = citations[index][0];
+        auteur.textContent = citations[index][1];
+        citation.classList.remove('fade-out');
+        auteur.classList.remove('fade-out');
+    }, 180);
+}
 nouveau.addEventListener('click',()=>{
-do{
-    nombreAleatoire =  generernombreentier(citations.length);
-}while(nombreAleatoire == dernier)
-    citation.textContent = citations[nombreAleatoire][0];
-    auteur.textContent = citations[nombreAleatoire][1];
+    do{
+        nombreAleatoire = generernombreentier(citations.length);
+    }while(nombreAleatoire == dernier)
+    afficherCitation(nombreAleatoire);
     dernier = nombreAleatoire;
-})
+});
+
+dernier = generernombreentier(citations.length);
+afficherCitation(dernier);

@@ -1,35 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="kade.css">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citations — Générateur</title>
+  <meta name="description" content="Une citation à lire, une autre à découvrir.">
+  <link rel="stylesheet" href="kade.css">
 </head>
 <body>
-    <div class="container h-100">
-  
-  <div class="row align-items-center justify-content-center h-100">
-    
-    <div class="col-md-8 col-lg-6 p-3">
-      <div class="bg-light shadow p-5">
-        <div id="citation" class="text-center">
-          La vie est un mystère qu'il faut vivre, et non un problème à résoudre.
-        </div>
-        <div class="bg-secondary w-25 mx-auto p-1 my-4"></div>
-        <div id="auteur" class="text-center">
-          Gandhi
-        </div>
-      </div>
-      
-      <div id="nouveau" class="mt-2 text-center p-3 text-white font-weight-bold text-uppercase">
-        Nouvelle citation
-      </div>
-    </div>
-    
-  </div>
-  
-</div>
+  <main class="page">
+    <p class="kicker">Citation du moment</p>
+
+    <blockquote id="citation" class="quote-text" aria-live="polite">
+      La vie est un mystère qu'il faut vivre, et non un problème à résoudre.
+    </blockquote>
+
+    <p id="auteur" class="quote-author">Gandhi</p>
+
+    <button id="nouveau" type="button" class="btn-new">
+      Une autre citation
+    </button>
+  </main>
+
+  <script src="kader.js"></script>
 </body>
-<script src="kader.js"></script>
 </html>
