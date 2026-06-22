@@ -28,7 +28,17 @@ let citations = [
     ["un arbre qui tombe fait plus de bruit qu'une foret qui pousse","KouaKou Roxane"],
     ["je pense donc je suis ","othniel oka"],
     ["qui ne tente rien n'a rien","Miss Bledja"],
-    ["je sais pas ce que je vais mettre ","AGBANHAN JEAN"]
+    ["je sais pas ce que je vais mettre ","AGBANHAN JEAN"],
+    ["si tu as faim mange ","Mr Paul"],
+    ["tant que le crapeau n'est pas encore tombe dans l'eau chaude il ne saura pas qu'il ya deux type d'eaux ","cherubain"],
+    ["ne refuse jamais ton alloco a quelqu'un qui a deja banane non mure","Alice Robea"],
+    ["Queen never cry","Noura"],
+    ["Qui vivra verra","Anna"],
+    ["c'est lorsque le coq finit sa ronde qu'il se permet de réveiller le village","Yann Wilfried"],
+    ["On me reproche mon emotion , mais jamais ce qui l'a provoqué","Orphée Noura"],
+    ["Tous les python ne sont pas venimeux ose donc te laisser mordre par l'un deux","Marie Prisca"],
+    ["Le succes n'est pas final, l'echec n'est pas fatal : c'est le courage de continuer qui compte.","Melissa"],
+    ["La trahison est réelle lorsque l'eau a participer a la cuisson du poisson", "Samira Kante"]
 ];
 let citation = document.querySelector('#citation');
 let nouveau = document.querySelector("#nouveau");
